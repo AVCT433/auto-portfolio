@@ -46,21 +46,21 @@
 ### 현재 PC에서 GitHub에 올리기 (최초 1회)
 
 ```powershell
-cd C:\Users\Yechan\Desktop\Projects\shinhan-wealthfolio-sync
+cd C:\Users\Yechan\Desktop\Projects\auto_portfolio
 git init
 git status   # .env, .venv, .venv32가 목록에 없는지 반드시 확인
 git add .
 git commit -m "Initial commit: Shinhan i indi to Wealthfolio sync"
 git branch -M main
-git remote add origin https://github.com/AVCT433/shinhan-wealthfolio-sync.git
+git remote add origin https://github.com/AVCT433/auto-portfolio.git
 git push -u origin main
 ```
 
 ### 새 PC에서 받아오기
 
 ```powershell
-git clone https://github.com/AVCT433/shinhan-wealthfolio-sync.git
-cd shinhan-wealthfolio-sync
+git clone https://github.com/AVCT433/auto-portfolio.git
+cd auto-portfolio
 ```
 
 > **GitHub 외에 직접 옮겨야 하는 것 (보안상 수동 처리)**
