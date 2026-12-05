@@ -1,0 +1,15 @@
+# Secrets & local data
+.env
+shinhan_snapshot.json
+krx_market_cache.json
+backups/
+*.log
+
+# Virtual environments
+.venv/
+.venv32/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
